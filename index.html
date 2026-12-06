@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noite do Filme • 1 Mês de Namoro</title>
+  <meta name="description" content="Noite do Filme — Sessão especial de 1 mês de namoro: catálogo, cardápio da noite, programação e ingresso." />
+  <meta name="theme-color" content="#0B2249" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%AC%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVEGAÇÃO ===================== -->
+  <header class="topbar" id="topbar">
+    <a href="#inicio" class="brand" aria-label="Voltar ao início">
+      <span class="brand-icon" aria-hidden="true">🎬</span>
+      <span class="brand-text">Noite do Filme</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Seções do site">
+      <a href="#ingresso">Ingresso</a>
+      <a href="#catalogo">Catálogo <span class="nav-count" data-film-count>0</span></a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#programacao">Programação</a>
+      <a href="#enviar" class="nav-cta">Enviar ingresso</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="inicio">
+      <div class="hero-beam" aria-hidden="true"></div>
+
+      <!-- Brilhos de 4 pontas -->
+      <svg class="sparkle s1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 C13 8 16 11 24 12 C16 13 13 16 12 24 C11 16 8 13 0 12 C8 11 11 8 12 0Z"/></svg>
+      <svg class="sparkle s2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 C13 8 16 11 24 12 C16 13 13 16 12 24 C11 16 8 13 0 12 C8 11 11 8 12 0Z"/></svg>
+      <svg class="sparkle s3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 C13 8 16 11 24 12 C16 13 13 16 12 24 C11 16 8 13 0 12 C8 11 11 8 12 0Z"/></svg>
+      <svg class="sparkle s4 dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 C13 8 16 11 24 12 C16 13 13 16 12 24 C11 16 8 13 0 12 C8 11 11 8 12 0Z"/></svg>
+      <svg class="sparkle s5 dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 C13 8 16 11 24 12 C16 13 13 16 12 24 C11 16 8 13 0 12 C8 11 11 8 12 0Z"/></svg>
+      <svg class="sparkle s6" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 C13 8 16 11 24 12 C16 13 13 16 12 24 C11 16 8 13 0 12 C8 11 11 8 12 0Z"/></svg>
+      <svg class="sparkle s7 gold" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 C13 8 16 11 24 12 C16 13 13 16 12 24 C11 16 8 13 0 12 C8 11 11 8 12 0Z"/></svg>
+
+      <!-- Câmera de cinema em silhueta -->
+      <svg class="hero-camera" viewBox="0 0 300 340" overflow="visible" aria-hidden="true">
+        <g fill="#1B0B0B">
+          <!-- tripé -->
+          <path d="M150 190 L70 340 L88 340 L158 205 Z"/>
+          <path d="M160 190 L175 340 L193 340 L176 192 Z"/>
+          <path d="M168 188 L270 330 L252 340 L158 200 Z"/>
+          <!-- corpo -->
+          <g transform="rotate(24 150 140)">
+            <rect x="95" y="105" width="130" height="85" rx="8"/>
+            <!-- lente / cone -->
+            <path d="M95 125 L60 125 L60 170 L95 170 Z"/>
+            <path d="M60 112 L10 95 L10 200 L60 183 Z"/>
+            <!-- rolos -->
+            <circle cx="135" cy="62" r="40"/>
+            <circle cx="205" cy="75" r="34"/>
+            <!-- alça -->
+            <rect x="225" y="130" width="28" height="18" rx="4"/>
+          </g>
+        </g>
+        <g transform="rotate(24 150 140)">
+          <rect x="120" y="125" width="70" height="45" rx="4" fill="#3d3a3a"/>
+          <rect x="130" y="135" width="40" height="6" rx="3" fill="#6b6767"/>
+          <rect x="130" y="148" width="50" height="6" rx="3" fill="#6b6767"/>
+          <circle cx="135" cy="62" r="22" fill="#FFF5DF"/>
+          <circle cx="135" cy="62" r="10" fill="#1B0B0B"/>
+          <circle cx="205" cy="75" r="18" fill="#FFF5DF"/>
+          <circle cx="205" cy="75" r="8" fill="#1B0B0B"/>
+        </g>
+      </svg>
+
+      <div class="hero-content">
+        <div class="hero-top">
+          <span class="badge">🩵 1 Mês de Namoro • Sessão Especial</span>
+          <h1 class="hero-title">
+            <span class="t-noite">Noite</span><span class="t-do">do</span>
+            <span class="t-filme">Filme</span>
+          </h1>
+          <p class="hero-sub" data-config="subtitulo">Escolhe os filmes e o que vamos comer pra nossa noite de 1 mês.</p>
+        </div>
+
+        <div class="hero-info">
+          <p class="hero-date"><span data-config="dataCurta">06/12</span><br />às <span data-config="horario">21h30</span></p>
+          <p class="hero-place"><strong>Local:</strong> <span data-config="local">Sofá lá de casa</span></p>
+          <div class="hero-actions">
+            <a href="#catalogo" class="btn btn-gold">🍿 Ver catálogo</a>
+            <a href="#programacao" class="btn btn-outline">🕰️ Programação</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== INGRESSO VIP ===================== -->
+    <section class="section section-cream" id="ingresso">
+      <div class="container">
+        <header class="section-head">
+          <span class="kicker">Feito pra gente</span>
+          <h2 class="section-title">Ingresso Digital VIP</h2>
+        </header>
+
+        <article class="ticket" aria-label="Ingresso VIP">
+          <div class="ticket-main">
+            <div class="ticket-head">
+              <span class="ticket-brand">🎬 Cine Nós Dois</span>
+              <span class="ticket-vip">VIP</span>
+            </div>
+            <h3 class="ticket-title">Noite do Filme</h3>
+            <dl class="ticket-grid">
+              <div><dt>Evento</dt><dd data-config="evento">1 Mês de Namoro</dd></div>
+              <div><dt>Assento</dt><dd data-config="assento">Sofá VIP</dd></div>
+              <div><dt>Data</dt><dd data-config="data">06/12/2026</dd></div>
+              <div><dt>Horário</dt><dd data-config="horario">21h30</dd></div>
+            </dl>
+          </div>
+          <div class="ticket-stub">
+            <span class="stub-label">Admite</span>
+            <span class="stub-number">2</span>
+            <span class="stub-label">pessoas</span>
+            <div class="barcode" aria-hidden="true"></div>
+            <span class="stub-code">Nº 0001 • 1M</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== CATÁLOGO ===================== -->
+    <section class="section section-navy" id="catalogo">
+      <div class="container">
+        <header class="section-head">
+          <span class="kicker">O que vai rolar</span>
+          <h2 class="section-title">Catálogo de Filmes</h2>
+          <p class="section-desc">Marca os filmes que você quer ver. Você já escolheu <strong><span data-film-count>0</span></strong>.</p>
+        </header>
+
+        <div class="catalog-tools">
+          <div class="filters" id="filters" role="group" aria-label="Filtrar por categoria"></div>
+          <label class="search">
+            <span class="visually-hidden">Buscar filme por título</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+            <input type="search" id="searchInput" placeholder="Buscar por título..." autocomplete="off" />
+          </label>
+        </div>
+
+        <div class="movies-grid" id="moviesGrid" aria-live="polite"></div>
+        <p class="empty-state" id="emptyState" hidden>Nada por aqui com esse filtro. Tenta procurar de outro jeito 🍿</p>
+      </div>
+    </section>
+
+    <!-- ===================== CARDÁPIO DA NOITE ===================== -->
+    <section class="section section-cream" id="cardapio">
+      <div class="container">
+        <header class="section-head">
+          <span class="kicker">Já está tudo decidido</span>
+          <h2 class="section-title">Cardápio da Noite</h2>
+          <p class="section-desc">Você não precisa escolher nada, é só chegar e aproveitar.</p>
+        </header>
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== PROGRAMAÇÃO ===================== -->
+    <section class="section section-navy" id="programacao">
+      <div class="container">
+        <header class="section-head">
+          <span class="kicker">Como vai ficar</span>
+          <h2 class="section-title">Programação da Noite</h2>
+          <p class="section-desc">Dá pra mudar a ordem dos filmes nas setas se quiser.</p>
+        </header>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- ===================== ENVIAR INGRESSO ===================== -->
+    <section class="section section-cream" id="enviar">
+      <div class="container">
+        <header class="section-head">
+          <span class="kicker">Fechar a noite</span>
+          <h2 class="section-title">Confirmar presença</h2>
+          <p class="section-desc">Aqui fica o resumo pronto pra mandar no WhatsApp ou copiar.</p>
+        </header>
+
+        <div class="send-box">
+          <div class="preview-phone">
+            <div class="preview-header">
+              <span class="preview-avatar">🎟️</span>
+              <span>Prévia do ingresso</span>
+            </div>
+            <pre class="preview-msg" id="ticketPreview"></pre>
+          </div>
+          <div class="send-actions">
+            <button type="button" class="btn btn-whatsapp" id="whatsappBtn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.1 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+              Enviar pelo WhatsApp
+            </button>
+            <button type="button" class="btn btn-navy" id="copyBtn">📋 Copiar ingresso</button>
+            <button type="button" class="btn btn-ghost" id="resetBtn">↺ Limpar escolhas</button>
+            <p class="send-hint">Se não marcar nenhum filme, vai como surpresa mesmo 😉</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>1 mês de namoro • Feito pra gente.</p>
+  </footer>
+
+  <!-- Atalho flutuante com contador -->
+  <a href="#programacao" class="floating-counter" id="floatingCounter" aria-label="Ver filmes escolhidos na programação">
+    🎟️ <span data-film-count>0</span> <span id="floatingLabel">filmes</span>
+  </a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
